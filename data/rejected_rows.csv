@@ -1,0 +1,4 @@
+employee_id,name,department,job_title,salary,hire_date,issue
+10026,"Adinolfi, Wilson  K",Production,Production Technician I,62506,2011-07-05,duplicate_employee_id
+99991,"Ait Sidi, Karthikeyan",IT/IS,Sr. DBA,104437,2030-01-01,future_or_invalid_hire_date
+99992,"Akinkuolie, Sarah",Production,Production Technician II,0,2011-07-05,invalid_salary
